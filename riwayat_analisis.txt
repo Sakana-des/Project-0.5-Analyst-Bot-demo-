@@ -1,0 +1,10 @@
+=== 2026-05-05 19:56:20 ===
+Soal    : Manakah yang bukan merupakan pertidaksamaan linear dua variabel (PtLDV)?
+i. 2x + 3y ≤ 6
+ii. x² + y ≤ 4
+iii. 3x - y > 5
+iv. x + y = 7
+v. 4x - 2y ≥ 8
+Jawaban : ii. x² + y ≤ 4
+Sumber  : Pertidaksamaan linear dua variabel (PtLDV) didefinisikan sebagai pertidaksamaan di mana pangkat tertinggi dari setiap variabel adalah satu. Pilihan ii (x² + y ≤ 4) memiliki variabel 'x' dengan pangkat dua (x²), sehingga bukan merupakan pertidaksamaan linear.
+
